@@ -6,7 +6,7 @@
 </div>
 
 @php $total = 0; @endphp
-<table class="table table-bordered bg-white">
+<table class="table table-modern">
   <thead>
     <tr><th>Periode</th><th>Nama</th><th>Gaji Bersih</th><th>Aksi</th></tr>
   </thead>

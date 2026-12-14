@@ -4,7 +4,7 @@
   <h4>Data Karyawan</h4>
   <a href="{{ route('karyawan.create') }}" class="btn btn-primary">+ Tambah</a>
 </div>
-<table class="table table-bordered bg-white">
+<table class="table table-modern">
   <thead>
     <tr><th>#</th><th>NIP</th><th>Nama</th><th>Jabatan</th><th>Gaji Pokok</th><th>Aksi</th></tr>
   </thead>
