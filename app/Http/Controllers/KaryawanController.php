@@ -46,8 +46,8 @@ class KaryawanController extends Controller
         return $r->validate([
             'nip'        => 'required|unique:karyawans,nip,' . $id,
             'nama'       => 'required|string|max:100',
-            'jabatan'    => 'required|in:Manager,Supervisor,Staff',
-            'gaji_pokok' => 'required|integer|min:1000000',
+            'jabatan'    => 'required|in:Manager,Supervisor,Staff,Administrasi,Cleaning Service',
+            'gaji_pokok' => 'required|integer|min:500000',
         ]);
     }
 }

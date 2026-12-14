@@ -20,7 +20,7 @@
   <div class="input-group">
     <span class="input-group-text bg-white"><i class="bi bi-briefcase"></i></span>
     <select name="jabatan" class="form-select">
-      @foreach(['Manager','Supervisor','Staff'] as $j)
+      @foreach(['Manager','Supervisor','Staff','Administrasi','Cleaning Service'] as $j)
         <option value="{{ $j }}" @selected(old('jabatan', $karyawan->jabatan ?? '') == $j)>{{ $j }}</option>
       @endforeach
     </select>

@@ -62,6 +62,12 @@ class PenggajianController extends Controller
             case 'Staff':
                 $tunjangan = 500000;
                 break;
+            case 'Administrasi':
+                $tunjangan = 750000;
+                break;
+            case 'Cleaning Service':
+                $tunjangan = 300000;
+                break;
             default:
                 $tunjangan = 0;
         }
